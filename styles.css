@@ -39,7 +39,7 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100dvh;
-  font-family: 'Outfit';
+  font-family: 'Outfit', Arial, Helvetica, sans-serif;
 }
 
 main {
