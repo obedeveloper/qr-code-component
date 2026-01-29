@@ -9,6 +9,8 @@
   --slate-300: hsl(212, 45%, 89%);
   --slate-500: hsl(216, 15%, 48%);
   --slate-900: hsl(218, 44%, 22%);
+
+  --card-shadow: 0 25px 25px 0 rgba(0, 0, 0, 4.77%);
 }
 
 /* outfit-regular - latin */
@@ -49,7 +51,7 @@ main {
   border-radius: 20px;
   padding: calc(16rem / 16);
   padding-block-end: 40px;
-  box-shadow: 0 25px 25px 0 rgba(0, 0, 0, 4.77%);
+  box-shadow: var(--card-shadow);
 }
 
 section {
