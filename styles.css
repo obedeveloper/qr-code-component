@@ -44,7 +44,7 @@ body {
 
 main {
   background-color: var(--white);
-  width: 320px;
+  width: 20rem;
   margin-inline: auto;
   border-radius: 20px;
   padding: 16px;
