@@ -47,7 +47,7 @@ main {
   width: 20rem;
   margin-inline: auto;
   border-radius: 20px;
-  padding: 16px;
+  padding: calc(16rem / 16);
   padding-block-end: 40px;
   box-shadow: 0 25px 25px 0 rgba(0, 0, 0, 4.77%);
 }
