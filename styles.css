@@ -48,7 +48,7 @@ main {
   margin-inline: auto;
   border-radius: 20px;
   padding: 16px;
-  padding-bottom: 40px;
+  padding-block-end: 40px;
   box-shadow: 0 25px 25px 0 rgba(0, 0, 0, 4.77%);
 }
 
